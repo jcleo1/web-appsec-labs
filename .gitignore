@@ -1,0 +1,5 @@
+.DS_Store
+# Burp project files can contain captured traffic and session cookies
+*.burp
+*.burp.backup
+.env
