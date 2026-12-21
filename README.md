@@ -14,7 +14,7 @@ OWASP Top 10: Injection
 
 | # | Lab | Status | Write-up |
 |---|---|---|---|
-| 01 | [SQL injection vulnerability in WHERE clause allowing retrieval of hidden data](https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data) | To do | |
+| 01 | [SQL injection vulnerability in WHERE clause allowing retrieval of hidden data](https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data) | Done | [Write-up](labs/01-sqli-hidden-data.md) |
 | 02 | [SQL injection vulnerability allowing login bypass](https://portswigger.net/web-security/sql-injection/lab-login-bypass) | To do | |
 
 ### Broken access control
